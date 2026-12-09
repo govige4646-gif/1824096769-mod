@@ -1,0 +1,22 @@
+﻿<ModifierDefs><List>	
+
+	<Modifier Name="Modifier_Horse_BlackLong_0" Type="Normal" Parent="Modifier_Horse_All_0">
+		<DisplayName>黑龙仆</DisplayName>
+		<BaseFive>1,1,1,1,1</BaseFive>
+		<Skills>
+			<li Name="Fabao" LevelOver="3"/>
+			<li Name="FightSkill" LevelOver="3"/>
+		</Skills>
+	</Modifier> 
+
+	<Modifier Name="Modifier_Horse_JYWuDiBYa_0" Type="Normal" Parent="Modifier_Horse_All_0">
+		<DisplayName>板鸭</DisplayName>
+		<BaseFive>1,1,1,1,1</BaseFive>
+		<Skills>
+			<li Name="Fabao" LevelOver="2"/>
+			<li Name="FightSkill" LevelOver="2"/>
+			<li Name="Zhen" LevelOver="2"/>
+		</Skills>
+	</Modifier> 
+
+</List></ModifierDefs>

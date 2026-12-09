@@ -1,0 +1,79 @@
+﻿<ThingDefs><List>
+
+	<ThingDef Type="Item" Name="Item_WuDiBYaEgg" Parent="MeatBase">
+	<TexPath>res\Sprs\object\object_jidan01</TexPath>
+	<ThingName>鸭蛋</ThingName>
+	<Desc>一颗鸭蛋。孵化要求：37-38℃的环境里、灵气需求0-999。</Desc>
+	<Rate>6</Rate>	
+	<Tags>
+		<Tag Name="Food" Level="2"/>
+		<Tag Name="DiscipleFood" Level="2"/>
+	</Tags>
+	<MaxStack>500</MaxStack>
+	<ElementKind>Tu</ElementKind>
+	<EggCondition>
+		<TempMin>37</TempMin>
+		<TempMax>38</TempMax>
+		<LingMin>0</LingMin>
+		<LingMax>999</LingMax>
+		<LightMin>0</LightMin>
+		<LightMax>999</LightMax>
+		<ElementKind>None</ElementKind>
+	</EggCondition>
+	<Item>
+		<Prices>
+			<TalkType>3</TalkType>
+			<BaseCount>25</BaseCount>
+			<li PriceTag="School">
+				<BuyPrice Value="10"/>
+				<SalePrice Value="10" />
+			</li>
+			<li PriceTag="Trade">
+				<BuyPrice Value="10" />
+				<SalePrice Value="10" />
+			</li>
+			<li PriceTag="Auction">
+				<BuyPrice Value="100" />
+				<SalePrice Value="0" />
+			</li>
+		</Prices>
+		<FabaoSuffix>蛋,珠,球,卵</FabaoSuffix>
+		<BeMaterial>
+			<RateWhenBeMain>6</RateWhenBeMain>
+			<CostMultiplier>0.3</CostMultiplier>
+		</BeMaterial>
+		<Food>
+			<EatDirectable>1</EatDirectable>
+			<Nutrition>35</Nutrition>
+		</Food>
+	</Item>
+	<Element>
+		<Kind>Tu</Kind>
+	</Element>
+	</ThingDef>
+	
+	<ThingDef Type="Item" Name="Item_WuDiBYaMeat" Parent="MeatBase">
+	<ThingName>鸭肉</ThingName>
+	<TexPath>res\Sprs\object\object_raw003</TexPath>
+	<Desc>鸭肉。</Desc>
+	<MaxStack>500</MaxStack>
+	<Beauty>2</Beauty>
+	<Rate>4</Rate>	
+	
+	<Item>
+		 <Food>
+			<EatDirectable>0</EatDirectable>
+			<Nutrition>60</Nutrition>
+			<PracticeNutrition>50</PracticeNutrition>
+		 </Food>
+		 <BeMaterial>
+			<RateWhenBeMain>6</RateWhenBeMain>
+			<CostMultiplier>0.5</CostMultiplier>
+			
+			<WorktoMakeRate>1</WorktoMakeRate>
+			<WorktoBuildRate>1</WorktoBuildRate>
+		</BeMaterial>
+	</Item>
+	</ThingDef>
+	
+</List></ThingDefs>

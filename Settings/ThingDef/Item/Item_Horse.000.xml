@@ -1,0 +1,77 @@
+<ThingDefs><List>
+
+	<ThingDef Type="Item" Name="Item_HorseFromBlackLong" Parent="Item_HorseBase">	
+		<ThingName>灵契:黑龙仆</ThingName>
+		<Rate>12</Rate>
+		<Beauty>15</Beauty>
+		<Item Lable="Horse">	
+			<NoHelian>1</NoHelian>
+			<Prices>
+				<TalkType>3</TalkType>
+				<BaseCount>1</BaseCount>
+				<li PriceTag="School">
+					<BuyPrice Value="5"/>
+					<SalePrice Value="0" />
+				</li>
+				<li PriceTag="Trade">
+					<BuyPrice Value="100" />
+					<SalePrice Value="20" />
+				</li>
+				<li PriceTag="Auction">
+					<BuyPrice Value="1500" />
+					<SalePrice Value="0" />
+				</li>
+			</Prices>
+			<NotRandom>1</NotRandom>
+			<Equip>
+				<EquptData>
+					<li modifier="Modifier_Horse_All_0" ValueScaleType="1"/>
+					<li modifier="Modifier_Horse_BlackLong_0" ValueScaleType="1"/>
+				</EquptData>
+				<HorseData>
+					<FromRace>BlackLong</FromRace>
+					<Speed>20</Speed>
+					<HRate>3</HRate>
+				</HorseData>
+			</Equip>
+		</Item>	
+	</ThingDef>
+
+	<ThingDef Type="Item" Name="Item_HorseFromJYWuDiBYa" Parent="Item_HorseBase">	
+		<ThingName>灵契:板鸭</ThingName>
+		<Rate>9</Rate>
+		<Beauty>15</Beauty>
+		<Item Lable="Horse">	
+			<NoHelian>1</NoHelian>
+			<Prices>
+				<TalkType>3</TalkType>
+				<BaseCount>1</BaseCount>
+				<li PriceTag="School">
+					<BuyPrice Value="5"/>
+					<SalePrice Value="0" />
+				</li>
+				<li PriceTag="Trade">
+					<BuyPrice Value="100" />
+					<SalePrice Value="20" />
+				</li>
+				<li PriceTag="Auction">
+					<BuyPrice Value="1500" />
+					<SalePrice Value="0" />
+				</li>
+			</Prices>
+			<NotRandom>1</NotRandom>
+			<Equip>
+				<EquptData>
+					<li modifier="Modifier_Horse_All_0" ValueScaleType="1"/>
+					<li modifier="Modifier_Horse_JYWuDiBYa_0" ValueScaleType="1"/>
+				</EquptData>
+				<HorseData>
+					<FromRace>JYWuDiBYa</FromRace>
+					<Speed>20</Speed>
+					<HRate>3</HRate>
+				</HorseData>
+			</Equip>
+		</Item>	
+	</ThingDef>
+
+</List></ThingDefs>

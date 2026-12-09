@@ -1,0 +1,238 @@
+<RaceDefs><List>
+
+<RaceDef Name="WuDang_WuDiBYa">
+	<DisplayName>板鸭</DisplayName>
+	<Desc>来自武当山的神奇的鸭子的后代！</Desc>
+	<Mod>Mod/Npc/Wudangya/Base</Mod>
+	<RaceType>Animal</RaceType>
+	<TalkBefore>嘎嘎，</TalkBefore>
+	<TalkAfter>，嘎嘎!</TalkAfter>
+	<MaleName>公</MaleName>
+	<FemaleName>母</FemaleName>
+	<MaleName></MaleName>
+	<FemaleName></FemaleName>
+	<NormalAttack>WuDangYa_NormalAttack</NormalAttack>
+	<Body>QuadrupedBody</Body>
+	<Revive>0</Revive>
+	<HasGenders>1</HasGenders>
+	<HasEquip>0</HasEquip>
+	<AdultAge>10</AdultAge>
+	<GenerateMinAge>10</GenerateMinAge>
+	<GenerateMaxAge>30</GenerateMaxAge>
+	<FreeLength>1</FreeLength>
+	<Rolepaint>res/Sprs/rolepainting/monster_wudangya1</Rolepaint>
+	<JYRace>JYWuDiBYa</JYRace>
+	<IllustratedHandLabel>Animal</IllustratedHandLabel>
+	<HorseData>
+		<Mod>Mod/Npc/Wudangya/Base</Mod>
+		<RideBip>Bip001 Spine</RideBip>
+		<Scale>2</Scale>
+		<OffsetX>0</OffsetX>
+		<OffsetY>-0.04</OffsetY>
+		<OffsetZ>0</OffsetZ>
+	</HorseData> 
+	<BreedingLikeTame>
+		<li>TameVeg</li>
+		<li>TameLing</li>
+	</BreedingLikeTame>
+	<Products>
+		<li>
+			<ProductTime>600</ProductTime>	
+			<Sex>Female</Sex>		
+			<ProductItems>
+				<li>
+					<ThingDef>Item_WuDiBYaEgg</ThingDef>
+					<Count>10</Count>
+					<Rate>1</Rate>
+				</li>
+			</ProductItems>
+		</li>
+	</Products> 
+	<RacePregnant>
+		<PregnantTime>6000</PregnantTime>
+		<PregnantInterval>16800</PregnantInterval>
+		<PregnantRate>0.01</PregnantRate>
+		<MinBirthCount>1</MinBirthCount>
+		<MaxBirthCount>2</MaxBirthCount>
+		<PregnantItem>Item_WuDiBYaEgg</PregnantItem>
+	</RacePregnant>
+	
+	<SlaughterItems>
+		<li>
+			<ThingDef>Item_WuDiBYaMeat</ThingDef>
+			<Count>80</Count>
+			<Rate>1</Rate>
+		</li>
+	</SlaughterItems>
+	<BaseFive>
+		<li Sex="Male" 	 AgeMin="0" 	AgeMax="999">1,1,1,1,1</li> 
+		<li Sex="Female" AgeMin="0" 	AgeMax="999">1,1,1,1,1</li>
+	</BaseFive>
+	<BaseP>
+		<li Name="RaceMaxAge" Value="MammalMaxAge_24"/>
+		<li Name="RaceMoveSpeed" Value="MammalMoveSpeed_NewYear"/>
+		<li Name="RaceMaxHp" Value="MammalMaxHp"/>
+		<li Name="RaceComfyTMin" Value="MammalComfyTMin"/>
+		<li Name="RaceComfyTMax" Value="MammalComfyTMax"/>
+		<li Name="RaceToleranceTMin" Value="MammalToleranceTMin"/>
+		<li Name="RaceToleranceTMax" Value="MammalToleranceTMax"/>
+		<li Name="RaceVisionRadius" Value="MammalVisionRadius"/>
+		<li Name="RaceBaseWorkSpeed" Value="MammalBaseWorkSpeed"/>
+		<li Name="RaceRecoveryPower" Value="MammalRecoveryPower"/>
+	</BaseP>
+</RaceDef>
+
+<RaceDef Name="JYWuDiBYa"  Parent="JYBase">
+	<DisplayName>妖板鸭</DisplayName>
+	<Desc>未觉醒灵智而获得力量的动物：妖板鸭！</Desc>
+	<Mod>Mod/Npc/Wudangya/Base</Mod>
+	<RaceType>Animal</RaceType>
+	<TalkBefore>嘎嘎，</TalkBefore>
+	<TalkAfter>，嘎嘎!</TalkAfter>
+	<MaleName></MaleName>
+	<FemaleName></FemaleName>
+	<MaleName></MaleName>
+	<FemaleName></FemaleName>
+	<NormalAttack>WuDangYa_NormalAttack</NormalAttack>
+	<Body>QuadrupedBody</Body>
+	<Revive>0</Revive>
+	<HasGenders>1</HasGenders>
+	<HasEquip>0</HasEquip>
+	<AdultAge>10</AdultAge>
+	<GenerateMinAge>10</GenerateMinAge>
+	<GenerateMaxAge>30</GenerateMaxAge>
+	<AdultAge>3</AdultAge>                                                    
+	<FreeAnis>
+		<li Name="Free" Length="3.3"/>
+		<li Name="Free2" Length="3.2"/>
+	</FreeAnis> 
+	<WarningRange>0</WarningRange>  
+	<StrikeBack>0.2</StrikeBack>       
+	<WinterHide>0</WinterHide>        
+	<RebornRace>WuDang_WuDiBYa</RebornRace>    
+	<FreeLength>2</FreeLength>
+	<Rolepaint>res/Sprs/rolepainting/monster_wudangya1</Rolepaint>
+	<JYRace>JYWuDiBYa</JYRace>
+	<IllustratedHandLabel>JYAnimal</IllustratedHandLabel>
+	<TexPath>tex://res/Sprs/tujian/TJ_JYji01</TexPath>      
+	<Rolepaint>res/Sprs/tujian/TJ_JYji01</Rolepaint>   
+	<HorseItem>Item_HorseFromJYWuDiBYa</HorseItem>      
+	<HorseData>
+		<Mod>Mod/Npc/Wudangya/Base</Mod>
+		<RideBip>Bip001 Spine</RideBip>
+		<Scale>2</Scale>
+		<OffsetX>0</OffsetX>
+		<OffsetY>-0.04</OffsetY>
+		<OffsetZ>0</OffsetZ>
+	</HorseData> 
+	<EliteDrops>                                                                                      
+		<Drop MinJinJie="1" MaxJinJie="12">                                                           
+			<Items>                                                                                   
+				<li>                                                                                  
+					<ThingDef>Item_WuDiBYaMeat</ThingDef>
+					<Count>80</Count>
+					<Rate>0.25</Rate>
+				</li>
+				<li>
+					<ThingDef>Item_MonsterBlood</ThingDef>
+					<Count>1</Count>
+					<Rate>1</Rate>
+				</li>
+				<li>
+					<ThingDef>Item_YaoLeather</ThingDef>
+					<Count>15</Count>
+					<Rate>1</Rate>
+				</li>
+			</Items>
+		</Drop>
+		<Drop MinJinJie="4" MaxJinJie="9">
+			<Items>
+				<li>                                                                                  
+					<ThingDef>Item_WuDiBYaMeat</ThingDef>
+					<Count>80</Count>
+					<Rate>0.25</Rate>
+				</li>
+				<li>
+					<ThingDef>Item_YaoLeather</ThingDef>
+					<Count>35</Count>
+					<Rate>0.25</Rate>
+				</li>
+			</Items>
+		</Drop>
+		<Drop MinJinJie="7" MaxJinJie="12">
+			<Items>
+				<li>                                                                                  
+					<ThingDef>Item_WuDiBYaMeat</ThingDef>
+					<Count>80</Count>
+					<Rate>0.25</Rate>
+				</li>
+				<li>
+					<ThingDef>Item_SoulPearl</ThingDef>
+					<Count>1</Count>
+					<Rate>1</Rate>
+				</li>
+				<li>
+					<ThingDef>Item_MonsterBlood</ThingDef>
+					<Count>2</Count>
+					<Rate>0.25</Rate>
+				</li>
+			</Items>
+		</Drop>
+		<Drop MinJinJie="10" MaxJinJie="12">
+			<Items>
+				<li>                                                                                  
+					<ThingDef>Item_WuDiBYaMeat</ThingDef>
+					<Count>80</Count>
+					<Rate>0.25</Rate>
+				</li>
+				<li>
+					<ThingDef>Item_YaoLeather</ThingDef>
+					<Count>40</Count>
+					<Rate>1</Rate>
+				</li>
+				<li>
+					<ThingDef>Item_YaoLeather1</ThingDef>
+					<Count>15</Count>
+					<Rate>0.2</Rate>
+				</li>
+				<li>
+					<ThingDef>Item_MonsterBlood</ThingDef>
+					<Count>5</Count>
+					<Rate>0.25</Rate>
+				</li>
+			</Items>
+		</Drop>
+		
+		<Drop MinJinJie="10" MaxJinJie="12">
+			<Items>
+				<li>                                                                                  
+					<ThingDef>Item_WuDiBYaMeat</ThingDef>
+					<Count>80</Count>
+					<Rate>0.25</Rate>
+				</li>
+				<li>
+					<ThingDef>Item_HorseFromJYWuDiBYa</ThingDef>
+					<Count>1</Count>
+					<Rate>0.1</Rate>
+				</li>
+			</Items>
+		</Drop>
+	</EliteDrops>
+	<BaseFive>
+		<li Sex="Male" 	 AgeMin="0" 	AgeMax="999">1,1,1,1,1</li> 
+		<li Sex="Female" AgeMin="0" 	AgeMax="999">1,1,1,1,1</li>
+	</BaseFive>
+	<BaseP>
+		<li Name="RaceMaxAge" Value="MammalMaxAge_24"/>
+		<li Name="RaceMoveSpeed" Value="MammalMoveSpeed_NewYear"/>
+		<li Name="RaceMaxHp" Value="MammalMaxHp"/>
+		<li Name="RaceComfyTMin" Value="MammalComfyTMin"/>
+		<li Name="RaceComfyTMax" Value="MammalComfyTMax"/>
+		<li Name="RaceToleranceTMin" Value="MammalToleranceTMin"/>
+		<li Name="RaceToleranceTMax" Value="MammalToleranceTMax"/>
+		<li Name="RaceVisionRadius" Value="MammalVisionRadius"/>
+		<li Name="RaceBaseWorkSpeed" Value="MammalBaseWorkSpeed"/>
+		<li Name="RaceRecoveryPower" Value="MammalRecoveryPower"/>
+	</BaseP>
+</RaceDef>
+</List></RaceDefs>

@@ -1,0 +1,91 @@
+﻿<RaceDefs><List>
+<RaceDef Name="Cattle1">
+	<DisplayName>奶牛</DisplayName>
+	<Desc>普通的动物：奶牛</Desc>
+	
+	<Mod>Mod/Npc/Cattle/Base</Mod>	<Revive>1</Revive>
+	<RaceType>Animal</RaceType>
+	<TexPath>tex://res/Sprs/tujian/TJ_niu01</TexPath>
+	<Rolepaint>res/Sprs/tujian/TJ_niu01</Rolepaint>
+	
+	<TalkBefore>哞哞，</TalkBefore>
+	<TalkAfter>，哞哞!</TalkAfter>
+	<MaleName>公</MaleName>
+	<FemaleName>母</FemaleName>
+	<NormalAttack>Cattle_NormalAttack</NormalAttack>
+	<Body>QuadrupedBody</Body>
+	<FreeAnis>
+		<li Name="Free" Length="4.4"/>
+		<li Name="Free2" Length="6.333"/>
+	</FreeAnis>
+	<HasGenders>1</HasGenders>
+	<HasEquip>0</HasEquip>
+	<GenerateMinAge>0.5</GenerateMinAge>
+	<GenerateMaxAge>35</GenerateMaxAge>
+	<AdultAge>5</AdultAge>
+	<StrikeBack>1</StrikeBack>
+	<WarningRange>1</WarningRange>
+	<YGRace>YGCattle</YGRace>
+	<JYRace>JYCattle</JYRace>
+	<IllustratedHandLabel>Animal</IllustratedHandLabel>
+	<HorseData>
+		<Mod>Mod/Npc/Cattle/Base</Mod>
+		<RideBip>Bip001 Spine2</RideBip>
+		<Scale>2</Scale>
+		<OffsetX>0</OffsetX>
+		<OffsetY>-0.175</OffsetY>
+		<OffsetZ>0</OffsetZ>
+	</HorseData>
+	<BreedingLikeTame>
+		<li>TameVeg</li>
+		<li>TameLing</li>
+	</BreedingLikeTame>
+	<RacePregnant>
+		<PregnantTime>6000</PregnantTime>
+		<PregnantInterval>16800</PregnantInterval>
+		<PregnantRate>0.01</PregnantRate>
+		<MinBirthCount>2</MinBirthCount>
+		<MaxBirthCount>5</MaxBirthCount>
+		<PregnantItem></PregnantItem>
+	</RacePregnant>
+	
+	<SlaughterItems>
+		<li>
+			<ThingDef>Item_CattleLeather</ThingDef>
+			<Count>40</Count>
+			<Rate>1</Rate>
+		</li>
+		<li>
+			<ThingDef>Item_Beef</ThingDef>
+			<Count>120</Count>
+			<Rate>1</Rate>
+		</li>
+		<li>
+			<ThingDef>Item_milk</ThingDef>
+			<Count>120</Count>
+			<Rate>1</Rate>
+		</li>
+	</SlaughterItems>
+	<BaseFive>
+		<li Sex="Male" 	 AgeMin="0" 	AgeMax="4"	>1,4,1,1,1</li> 
+		<li Sex="Male" 	 AgeMin="5" 	AgeMax="25"	>4,7,1,3,1</li> 
+		<li Sex="Male" 	 AgeMin="25" 	AgeMax="35"	>3,6,1,3,1</li> 
+		<li Sex="Female" 	 AgeMin="0" 	AgeMax="4"	>1,4,1,1,1</li> 
+		<li Sex="Female" 	 AgeMin="5" 	AgeMax="25"	>4,7,1,3,1</li> 
+		<li Sex="Female" 	 AgeMin="25" 	AgeMax="35"	>3,6,1,3,1</li> 
+	</BaseFive>
+	<BaseP>
+		<li Name="RaceMaxAge" Value="MammalMaxAge_45"/>
+		<li Name="RaceMoveSpeed" Value="MammalMoveSpeed"/>
+		<li Name="RaceMaxHp" Value="MammalMaxHp"/>
+		<li Name="RaceComfyTMin" Value="MammalComfyTMin"/>
+		<li Name="RaceComfyTMax" Value="MammalComfyTMax"/>
+		<li Name="RaceToleranceTMin" Value="MammalToleranceTMin"/>
+		<li Name="RaceToleranceTMax" Value="MammalToleranceTMax"/>
+		<li Name="RaceVisionRadius" Value="MammalVisionRadius"/>
+		<li Name="RaceBaseWorkSpeed" Value="MammalBaseWorkSpeed"/>
+		<li Name="RaceRecoveryPower" Value="MammalRecoveryPower"/>
+	</BaseP>
+</RaceDef>
+
+</List></RaceDefs>

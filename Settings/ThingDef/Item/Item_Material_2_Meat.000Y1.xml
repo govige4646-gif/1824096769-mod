@@ -1,0 +1,28 @@
+﻿<ThingDefs><List>
+	<ThingDef Type="Item" Name="Item_milk" Parent="MeatBase">
+	<ThingName>牛奶</ThingName>
+	<TexPath>Spr\object\food00027.png</TexPath>
+	<Desc>奶牛产的牛乳。</Desc>
+	<MaxStack>500</MaxStack>
+	<Beauty>-2</Beauty>
+	<Rate>3</Rate>	
+	
+	<Item>
+		 <Food>
+			<EatDirectable>0</EatDirectable>
+			<Water>50</Water>
+			<Nutrition>75</Nutrition>
+			<PracticeNutrition>20</PracticeNutrition>
+		 </Food>
+		 <BeMaterial>
+			<RateWhenBeMain>6</RateWhenBeMain>
+			<CostMultiplier>0.5</CostMultiplier>
+			
+			<WorktoMakeRate>1</WorktoMakeRate>
+			<WorktoBuildRate>1</WorktoBuildRate>
+		</BeMaterial>
+	</Item>
+	</ThingDef>
+	
+	
+</List></ThingDefs>

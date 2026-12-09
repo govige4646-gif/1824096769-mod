@@ -1,0 +1,335 @@
+﻿<RaceDefs><List>
+<RaceDef Name="BlackLong" Parent="JYBase">
+	<DisplayName>黑龙仆</DisplayName>
+	<Desc>阴阳之力衍化出的仆役</Desc>
+	<Mod>Mod/Npc/Longzhipuyi_night/Base</Mod>
+	<Template>Npc_BlackLong</Template>
+	<RaceType>Animal</RaceType>
+	<Revive>0</Revive>
+	<MaleName></MaleName>
+	<FemaleName></FemaleName>
+	<NormalAttack>BlackLong_NormalAttack</NormalAttack>
+	<Body>SnakeBody</Body>
+	<HasGenders>0</HasGenders>
+	<HasEquip>0</HasEquip>
+	<GenerateMinAge>0.5</GenerateMinAge>
+	<GenerateMaxAge>45</GenerateMaxAge>
+	<AdultAge>40</AdultAge>
+	<StrikeBack>1</StrikeBack>
+	<WarningRange>0</WarningRange>
+	<WinterHide>0</WinterHide>
+	<RebornRace>BlackLong</RebornRace>
+	<IllustratedHandLabel>JYAnimal</IllustratedHandLabel>
+	<HorseItem>Item_HorseFromBlackLong</HorseItem>     
+	<HorseData>
+		<Mod>Mod/Npc/Longzhipuyi_night/Base</Mod>
+		<RideBip>Bip001 Spine1</RideBip>
+		<Scale>1.5</Scale>
+		<OffsetX>0</OffsetX>
+		<OffsetY>-0.05</OffsetY>
+		<OffsetZ>0</OffsetZ>
+	</HorseData>	
+	<IllustratedHandLabel>Dele</IllustratedHandLabel>
+	<!--<CastBip>Bip01 R Hand</CastBip>-->
+	
+	<Collider>
+		<!--(0Empty 1Base) 2EmptyCenter 4EmptyWorkspace-->
+		<Data>
+		[0,0,1,0,0],
+		[0,1,1,1,0],
+		[1,1,3,1,1],
+		[0,1,1,1,0],
+		[0,0,1,0,0],
+		</Data>
+	</Collider>
+	<ForbidFly>1</ForbidFly>
+	
+	<EliteDrops>
+		<Drop MinJinJie="1" MaxJinJie="12">
+			<Items>
+				<li>
+					<ThingDef>Item_YaoLeather</ThingDef>
+					<Count>94</Count>
+					<Rate>1</Rate>
+				</li>
+				<li>
+					<ThingDef>Item_XieHunLu</ThingDef>
+					<Count>1</Count>
+					<Rate>0.5</Rate>
+				</li>
+				<li>
+					<ThingDef>Item_MonsterBlood</ThingDef>
+					<Count>3</Count>
+					<Rate>0.25</Rate>
+				</li>
+				<li>
+					<ThingDef>Item_SoulCrystalYou</ThingDef>
+					<Count>1</Count>
+					<Rate>0.25</Rate>
+				</li>
+			</Items>
+		</Drop>
+		<Drop MinJinJie="4" MaxJinJie="9">
+			<Items>
+				<li>
+					<ThingDef>Item_XieHunLu</ThingDef>
+					<Count>1</Count>
+					<Rate>0.5</Rate>
+				</li>
+				<li>
+					<ThingDef>Item_YaoLeather</ThingDef>
+					<Count>35</Count>
+					<Rate>0.25</Rate>
+				</li>
+			</Items>
+		</Drop>
+		<Drop MinJinJie="7" MaxJinJie="12">
+			<Items>
+				<li>
+					<ThingDef>Item_XieHunLu</ThingDef>
+					<Count>1</Count>
+					<Rate>0.5</Rate>
+				</li>
+				<li>
+					<ThingDef>Item_XieHunLu</ThingDef>
+					<Count>1</Count>
+					<Rate>1</Rate>
+				</li>
+				<li>
+					<ThingDef>Item_SoulCrystalYou</ThingDef>
+					<Count>2</Count>
+					<Rate>0.25</Rate>
+				</li>
+			</Items>
+		</Drop>
+		<Drop MinJinJie="10" MaxJinJie="12">
+			<Items>
+				<li>
+					<ThingDef>Item_XieHunLu</ThingDef>
+					<Count>1</Count>
+					<Rate>0.5</Rate>
+				</li>
+				<li>
+					<ThingDef>Item_YaoLeather</ThingDef>
+					<Count>40</Count>
+					<Rate>1</Rate>
+				</li>
+				<li>
+					<ThingDef>Item_YaoLeather1</ThingDef>
+					<Count>15</Count>
+					<Rate>0.2</Rate>
+				</li>
+				<li>
+					<ThingDef>Item_SoulCrystalYou</ThingDef>
+					<Count>5</Count>
+					<Rate>0.25</Rate>
+				</li>
+			</Items>
+		</Drop>
+		
+		<Drop MinJinJie="10" MaxJinJie="12">
+			<Items>
+				<li>
+					<ThingDef>Item_MiBao_WuDuZhuXianSword</ThingDef>
+					<Count>1</Count>
+					<Rate>0.1</Rate>
+				</li>
+				<li>
+					<ThingDef>Item_HorseFromBlackLong</ThingDef>
+					<Count>1</Count>
+					<Rate>0.1</Rate>
+				</li>
+			</Items>
+		</Drop>
+	</EliteDrops>
+	
+	<BaseFive>
+		<li Sex="Male" 	 AgeMin="0" 	AgeMax="2"	>2,4,1,1,2</li> 
+		<li Sex="Male" 	 AgeMin="3" 	AgeMax="9"	>3,4,1,2,2</li> 
+		<li Sex="Male" 	 AgeMin="10" 	AgeMax="30"	>4,4,1,3,3</li> 
+		<li Sex="Male" 	 AgeMin="31" 	AgeMax="50"	>6,4,1,5,4</li> 
+		<li Sex="Female" 	 AgeMin="0" 	AgeMax="2"	>2,4,1,1,2</li> 
+		<li Sex="Female" 	 AgeMin="3" 	AgeMax="9"	>3,4,1,2,2</li> 
+		<li Sex="Female" 	 AgeMin="10" 	AgeMax="30"	>4,4,1,3,3</li> 
+		<li Sex="Female" 	 AgeMin="31" 	AgeMax="50"	>6,4,1,5,4</li> 
+	</BaseFive>
+	<BaseP>
+		<li Name="RaceMaxAge" Value="PoikilothermMaxAge_50"/>
+		<li Name="RaceMoveSpeed" Value="PoikilothermMoveSpeed_Snake"/>
+		<li Name="RaceMaxHp" Value="PoikilothermMaxHp"/>
+		<li Name="RaceComfyTMin" Value="PoikilothermComfyTMin"/>
+		<li Name="RaceComfyTMax" Value="PoikilothermComfyTMax"/>
+		<li Name="RaceToleranceTMin" Value="PoikilothermToleranceTMin"/>
+		<li Name="RaceToleranceTMax" Value="PoikilothermToleranceTMax"/>
+		<li Name="RaceVisionRadius" Value="PoikilothermVisionRadius"/>
+		<li Name="RaceBaseWorkSpeed" Value="PoikilothermBaseWorkSpeed"/>
+		<li Name="RaceRecoveryPower" Value="PoikilothermRecoveryPower"/>
+	</BaseP>
+</RaceDef>
+
+<RaceDef Name="MFei" Parent="JYBase">
+	<DisplayName>魔蜚</DisplayName>
+	<Desc>魔化的蜚。</Desc>
+	<Mod>Mod/Npc/Fei/Base</Mod>
+	<Template>Npc_MFei</Template>
+	<RaceType>Animal</RaceType>
+	<Revive>0</Revive>
+	<MaleName></MaleName>
+	<FemaleName></FemaleName>
+	<NormalAttack>MFei_NormalAttack</NormalAttack>
+	<Body>QuadrupedBody</Body>
+	<FreeLength>2.667</FreeLength>
+	<FreeAni>
+		<li>Free</li>
+		<li>Free2</li>
+	</FreeAni>
+	<HasGenders>0</HasGenders>
+	<HasEquip>0</HasEquip>
+	<GenerateMinAge>0.5</GenerateMinAge>
+	<GenerateMaxAge>12</GenerateMaxAge>
+	<AdultAge>5</AdultAge>
+	<StrikeBack>1</StrikeBack>
+	<WarningRange>4</WarningRange>
+	<RebornRace>Fei</RebornRace>
+	<IllustratedHandLabel>JYAnimal</IllustratedHandLabel>	
+	<HorseItem>Item_HorseFromFei</HorseItem>     
+	<HorseData>
+		<Mod>Mod/Npc/Fei/Base</Mod>
+		<RideBip>Bip001 Spine1</RideBip>
+		<Scale>1</Scale>
+		<OffsetX>0</OffsetX>
+		<OffsetY>-0.1</OffsetY>
+		<OffsetZ>0</OffsetZ>
+	</HorseData>	
+	<IllustratedHandLabel>Dele</IllustratedHandLabel>
+	<Collider>
+		<!--(0Empty 1Base) 2EmptyCenter 4EmptyWorkspace-->
+		<Data>
+		[0,1,0],
+		[1,3,1],
+		[0,1,0],
+		</Data>
+	</Collider>
+	
+	<EliteDrops>
+		<Drop MinJinJie="1" MaxJinJie="12">
+			<Items>
+				<li>
+					<ThingDef>Item_FeiLeather</ThingDef>
+					<Count>94</Count>
+					<Rate>1</Rate>
+				</li>
+				<li>
+					<ThingDef>Item_SoulPearl</ThingDef>
+					<Count>1</Count>
+					<Rate>0.5</Rate>
+				</li>
+				<li>
+					<ThingDef>Item_MonsterBlood</ThingDef>
+					<Count>3</Count>
+					<Rate>0.25</Rate>
+				</li>
+				<li>
+					<ThingDef>Item_MonsterBlood</ThingDef>
+					<Count>1</Count>
+					<Rate>0.25</Rate>
+				</li>
+			</Items>
+		</Drop>
+		<Drop MinJinJie="4" MaxJinJie="9">
+			<Items>
+				<li>
+					<ThingDef>Item_SoulPearl</ThingDef>
+					<Count>1</Count>
+					<Rate>0.5</Rate>
+				</li>
+				<li>
+					<ThingDef>Item_YaoLeather</ThingDef>
+					<Count>35</Count>
+					<Rate>0.25</Rate>
+				</li>
+			</Items>
+		</Drop>
+		<Drop MinJinJie="7" MaxJinJie="12">
+			<Items>
+				<li>
+					<ThingDef>Item_SoulPearl</ThingDef>
+					<Count>1</Count>
+					<Rate>0.5</Rate>
+				</li>
+				<li>
+					<ThingDef>Item_SoulPearl</ThingDef>
+					<Count>1</Count>
+					<Rate>1</Rate>
+				</li>
+				<li>
+					<ThingDef>Item_MonsterBlood</ThingDef>
+					<Count>2</Count>
+					<Rate>0.25</Rate>
+				</li>
+			</Items>
+		</Drop>
+		<Drop MinJinJie="10" MaxJinJie="12">
+			<Items>
+				<li>
+					<ThingDef>Item_SoulPearl</ThingDef>
+					<Count>1</Count>
+					<Rate>0.5</Rate>
+				</li>
+				<li>
+					<ThingDef>Item_YaoLeather</ThingDef>
+					<Count>40</Count>
+					<Rate>1</Rate>
+				</li>
+				<li>
+					<ThingDef>Item_YaoLeather1</ThingDef>
+					<Count>15</Count>
+					<Rate>0.2</Rate>
+				</li>
+				<li>
+					<ThingDef>Item_MonsterBlood</ThingDef>
+					<Count>5</Count>
+					<Rate>0.25</Rate>
+				</li>
+			</Items>
+		</Drop>
+		
+		<Drop MinJinJie="10" MaxJinJie="12">
+			<Items>
+				<li>
+					<ThingDef>MFei_NormalAttack1</ThingDef>
+					<Count>1</Count>
+					<Rate>0.1</Rate>
+				</li>
+				<li>
+					<ThingDef>Item_HorseFromFei</ThingDef>
+					<Count>1</Count>
+					<Rate>0.1</Rate>
+				</li>
+			</Items>
+		</Drop>
+	</EliteDrops>
+	
+	<BaseFive>
+		<li Sex="Male" 	 AgeMin="0" 	AgeMax="2"	>2,2,1,1,2</li> 
+		<li Sex="Male" 	 AgeMin="3" 	AgeMax="9"	>5,6,1,3,2</li> 
+		<li Sex="Male" 	 AgeMin="10" 	AgeMax="12"	>4,9,1,4,2</li> 
+		<li Sex="Female" 	 AgeMin="0" 	AgeMax="2"	>2,2,1,1,2</li> 
+		<li Sex="Female" 	 AgeMin="3" 	AgeMax="9"	>5,63,1,3,2</li> 
+		<li Sex="Female" 	 AgeMin="10" 	AgeMax="12"	>4,9,1,4,2</li> 
+	</BaseFive>
+	<BaseP>
+		<li Name="RaceMaxAge" Value="MammalMaxAge_15"/>
+		<li Name="RaceMoveSpeed" Value="MammalMoveSpeed"/>
+		<li Name="RaceMaxHp" Value="MammalMaxHp"/>
+		<li Name="RaceComfyTMin" Value="MammalComfyTMin"/>
+		<li Name="RaceComfyTMax" Value="MammalComfyTMax"/>
+		<li Name="RaceToleranceTMin" Value="MammalToleranceTMin"/>
+		<li Name="RaceToleranceTMax" Value="MammalToleranceTMax"/>
+		<li Name="RaceVisionRadius" Value="MammalVisionRadius"/>
+		<li Name="RaceBaseWorkSpeed" Value="MammalBaseWorkSpeed"/>
+		<li Name="RaceRecoveryPower" Value="MammalRecoveryPower"/>
+	</BaseP>
+</RaceDef>
+
+</List></RaceDefs>

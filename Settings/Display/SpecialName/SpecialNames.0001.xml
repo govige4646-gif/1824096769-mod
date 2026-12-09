@@ -1,0 +1,25 @@
+﻿<SpecialNames><List>
+	<SpecialItem Name="Item_HomeFood">
+		<Item_milk>
+			<Name Name="烤牛奶" Desc=""/>
+			<Name Name="炸牛奶" Desc=""/>
+			<Name Name="牛奶串串" Desc=""/>
+			<Name Name="木瓜牛奶" Desc=""/>
+			<Name Name="冰镇牛奶" Desc=""/>
+		</Item_milk>
+	</SpecialItem>
+	<SpecialItem Name="Item_DeliciousFood">
+		<Item_milk>
+			<Name Name="白玉奶" Desc=""/>
+			<Name Name="杨枝甘露" Desc=""/>
+			<Name Name="奶香炒饭" Desc=""/>
+			<Name Name="奶香豆腐" Desc="美妙绝伦"/>
+			<Name Name="牛奶圈圈" Desc="现代的味道"/>
+		</Item_milk>
+	</SpecialItem>
+	<SpecialItem Name="Item_DelicacyFood">
+		<Item_milk>
+			<Name Name="奶香芝士薄饼" Desc="早知道，还是这道菜.."/>
+		</Item_milk>
+	</SpecialItem>
+</List></SpecialNames>

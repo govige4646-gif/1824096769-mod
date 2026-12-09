@@ -1,0 +1,50 @@
+﻿<SpecialNames><List>
+	<SpecialItem Name="Item_HomeFood">
+		<Item_WuDiBYaEgg>
+			<li Name="鸭蛋布丁" Desc=""/>
+			<li Name="鸭蛋饼" Desc=" "/>
+			<li Name="酸辣鸭蛋羹" Desc=" "/>
+			<li Name="咸菜炒鸭蛋" Desc=" "/>
+			<li Name="生鸭蛋拌饭" Desc=" "/>
+			<li Name="鸭蛋炒饭" Desc=" "/>
+			<li Name="水煮鸭蛋" Desc=" "/>
+			<li Name="咸鸭蛋" Desc=" "/>
+		</Item_WuDiBYaEgg>
+		<Item_WuDiBYaMeat>
+			<Name Name="麻辣鸭肉" Desc=""/>
+			<Name Name="红烧鸭肉" Desc=""/>
+			<Name Name="清炒鸭肝" Desc=""/>
+			<Name Name="酸辣鸭杂" Desc=""/>
+			<Name Name="碳烤鸭肉" Desc="有点像鸡肉味，嘎嘣脆"/>
+		</Item_WuDiBYaMeat>
+	</SpecialItem>
+	<SpecialItem Name="Item_DeliciousFood">
+		<Item_WuDiBYaEgg>
+			<li Name="五香卤鸭蛋" Desc=""/>
+			<li Name="秘制老鸭蛋" Desc=""/>
+			<li Name="水果烤鸭蛋" Desc=""/>
+			<li Name="香煎鸭蛋" Desc=""/>
+			<li Name="炙烤鸭蛋" Desc=""/>
+			<li Name="虎皮鸭蛋" Desc=""/>
+		</Item_WuDiBYaEgg>
+		<Item_WuDiBYaMeat>
+			<li Name="水煮鸭肉" Desc=""/>
+			<li Name="上汤金鸭" Desc=""/>
+			<li Name="炖煮鸭翅" Desc=""/>
+			<li Name="鸭肉丸子" Desc=""/>
+			<li Name="鸭肉香肠" Desc=""/>
+			<li Name="爆炒鸭肉" Desc=""/>
+			<li Name="砂锅鸭肉" Desc=""/>
+			<li Name="香菇鸭乱炖" Desc=""/>
+			<li Name="黄金鸭肉" Desc=""/>
+		</Item_WuDiBYaMeat>
+	</SpecialItem>
+	<SpecialItem Name="Item_DelicacyFood">
+		<Item_WuDiBYaEgg>
+			<Name Name="无蛋黄" Desc="感觉不像真的.."/>
+		</Item_WuDiBYaEgg>
+		<Item_WuDiBYaMeat>
+			<Name Name="北京烤鸭" Desc="早知道，还是这道菜.."/>
+		</Item_WuDiBYaMeat>
+	</SpecialItem>
+</List></SpecialNames>

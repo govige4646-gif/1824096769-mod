@@ -1,0 +1,114 @@
+﻿<ThingDefs><List>
+	<ThingDef Type="Item" Name="Item_TirgerLeather1" Parent="LeatherBase">
+	
+	
+	<ThingName>老虎皮</ThingName>
+	<TexPath>res\Sprs\object\object_ApieceOfFur</TexPath>
+	<Desc>一块老虎皮，结实耐用。</Desc>
+	<MaxStack>500</MaxStack>
+	<Beauty>-2</Beauty>
+	<Rate>3</Rate>	
+	<Color>8D8570FF</Color>
+	<Flammability>
+		<Flammability>0.4</Flammability>
+		<FlameSpawnThingDef></FlameSpawnThingDef>
+		<FlameSpawnChance>0</FlameSpawnChance>
+	</Flammability>
+	
+	<Item Lable="Leather">
+		 
+		<FuelMultiplier>1</FuelMultiplier>
+		<BeMaterial>
+			<RateWhenBeMain>5</RateWhenBeMain>
+			<ClothesColorID>8</ClothesColorID>
+			
+			<CostMultiplier>0.5</CostMultiplier>
+			<NamePrefix>老虎皮</NamePrefix>
+			
+			<LingShieldWhenBeMain>0</LingShieldWhenBeMain>
+			
+			<TemperatureMaxAddWhenBeMain>-8</TemperatureMaxAddWhenBeMain>
+			<TemperatureMinAddWhenBeMain>-10</TemperatureMinAddWhenBeMain>
+			
+			<ColorWhenBeMain>8D8570FF</ColorWhenBeMain>
+			
+			<MaxHitPointsPerNum>6</MaxHitPointsPerNum>
+			<LingNumberRate>0.3</LingNumberRate>
+			
+			<FlammabilityWhenBeMain>0.4</FlammabilityWhenBeMain>
+			<BeautyWhenBeMain>2</BeautyWhenBeMain>
+			
+			<WorktoMakeRate>1</WorktoMakeRate>
+			<WorktoBuildRate>1</WorktoBuildRate>
+		</BeMaterial>
+	</Item>
+	</ThingDef>
+		
+	<ThingDef Type="Item" Name="Item_TirgerLeather2" Parent="LeatherBase">
+	<ThingName>老虎皮革</ThingName>
+	<TexPath>res\Sprs\object\object_ApieceOfFur</TexPath>
+	<Desc>一块老虎皮制的革，结实耐用。</Desc>
+	<MaxStack>1000</MaxStack>
+	<Beauty>8</Beauty>
+	<Rate>7</Rate>	
+	<Color>8D8570FF</Color>
+	<Flammability>
+		<Flammability>0.4</Flammability>
+		<FlameSpawnThingDef></FlameSpawnThingDef>
+		<FlameSpawnChance>0</FlameSpawnChance>
+	</Flammability>
+	
+	<Item Lable="Leather">
+		<Prices>
+			<TalkType>2</TalkType>
+			<BaseCount>25</BaseCount>
+			<li PriceTag="School">
+				<BuyPrice Value="50"/>
+				<SalePrice Value="50" />
+			</li>
+			<li PriceTag="Trade">
+				<BuyPrice Value="100" />
+				<SalePrice Value="100" />
+			</li>
+			<li PriceTag="Auction">
+				<BuyPrice Value="100" />
+				<SalePrice Value="0" />
+			</li>
+		</Prices>
+		<NotRandom>2</NotRandom>
+		<FuelMultiplier>1</FuelMultiplier>
+		<BeMade>
+			<WorkToMake>100</WorkToMake>
+			<Quality>0</Quality>
+			<ArtDesc></ArtDesc>
+			<CostItems>
+				<Item name = "Item_TirgerLeather1" count = "10"/>
+			</CostItems>
+		</BeMade> 
+		<BeMaterial>
+			<RateWhenBeMain>8</RateWhenBeMain>
+			<ClothesColorID>7</ClothesColorID>
+			
+			<CostMultiplier>0.3</CostMultiplier>
+			<NamePrefix>老虎皮</NamePrefix>
+			
+			<LingShieldWhenBeMain>0</LingShieldWhenBeMain>
+			
+			<TemperatureMaxAddWhenBeMain>30</TemperatureMaxAddWhenBeMain>
+			<TemperatureMinAddWhenBeMain>-26</TemperatureMinAddWhenBeMain>
+			
+			<ColorWhenBeMain>8D8570FF</ColorWhenBeMain>
+			
+			<MaxHitPointsPerNum>6</MaxHitPointsPerNum>
+			<LingNumberRate>0.3</LingNumberRate>
+			
+			<FlammabilityWhenBeMain>0.4</FlammabilityWhenBeMain>
+			<BeautyWhenBeMain>2</BeautyWhenBeMain>
+			
+			<WorktoMakeRate>1</WorktoMakeRate>
+			<WorktoBuildRate>1</WorktoBuildRate>
+		</BeMaterial>
+	</Item>
+	</ThingDef>
+	
+</List></ThingDefs>
